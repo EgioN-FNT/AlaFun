@@ -17,7 +17,7 @@ load_dotenv()
 console = configure_logging()
 log = logging.getLogger("alafun")
 
-DISCORD_TOKEN = os.getenv("DISCORD_TOKEN") or os.getenv("DISCORD_BOT_TOKEN")
+from config import DISCORD_TOKEN
 
 
 COGS_TO_LOAD = (
