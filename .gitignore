@@ -1,0 +1,24 @@
+# Secrets: never upload local credentials
+.env
+.env.*
+!.env.example
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Runtime state: Bothost stores these in /app/data
+# Also exclude local copies if DATA_DIR is not set on the development PC.
+data/
+counts.json
+rewards.json
+counting.json
+votes.json
+role_panels.json

@@ -1,0 +1,401 @@
+{
+  "event_name": "ALAY — Alathea Legends Awards of the Year",
+  "background": "assets/nominations/bg.png",
+  "nominations": [
+    {
+      "id": "alay_king",
+      "title": "ALAY King",
+      "emoji": "👑",
+      "description": "Выберите участника, достойного титула ALAY King.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "participants": [
+        {
+          "display_name": "Apelsinov",
+          "user_id": 740904136895102999
+        },
+        {
+          "display_name": "Dimon1449",
+          "user_id": 981370062663483433
+        },
+        {
+          "display_name": "Данилофф2008",
+          "user_id": 1410260842708074507
+        },
+        {
+          "display_name": "Shark",
+          "user_id": 1513269139194773504
+        },
+        {
+          "display_name": "Abdul",
+          "user_id": 1217457275225112626
+        },
+        {
+          "display_name": "The Viking",
+          "user_id": 632893088146260005
+        },
+        {
+          "display_name": "Serious Stev",
+          "user_id": 507502716155854848
+        },
+        {
+          "display_name": "Dark Angel",
+          "user_id": 1067644373036175400
+        },
+        {
+          "display_name": "Megadavus",
+          "user_id": 604944158142103587
+        },
+        {
+          "display_name": "Citov",
+          "user_id": 1270988863661146112
+        }
+      ]
+    },
+    {
+      "id": "alay_queen",
+      "title": "ALAY Queen",
+      "emoji": "👑",
+      "description": "Выберите участницу, достойную титула ALAY Queen.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "background": "assets/nominations/queen.png",
+      "participants": [
+        {
+          "display_name": "Asuna",
+          "user_id": 1247639212073812063
+        },
+        {
+          "display_name": "Loony",
+          "user_id": 974999269004148746
+        },
+        {
+          "display_name": "Салют",
+          "user_id": 1083011210900930560
+        },
+        {
+          "display_name": "ДП6",
+          "user_id": 1097547362735493311
+        },
+        {
+          "display_name": "Linka",
+          "user_id": 1015986488212717629
+        },
+        {
+          "display_name": "Roxanne87",
+          "user_id": 1278635832961531982
+        },
+        {
+          "display_name": "Фиалка",
+          "user_id": 1050000768612175952
+        },
+        {
+          "display_name": "Shark",
+          "user_id": 1513269139194773504
+        },
+        {
+          "display_name": "Domexiryaa",
+          "user_id": 1537769610521088041
+        },
+        {
+          "display_name": "Rassela",
+          "user_id": 1200074444392116285
+        }
+      ]
+    },
+    {
+      "id": "alay_creator",
+      "title": "ALAY Творец года",
+      "emoji": "🎨",
+      "description": "Выберите участника, достойного титула ALAY Творец года.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "background": "assets/nominations/creator.png",
+      "participants": [
+        {
+          "display_name": "Shark",
+          "user_id": 1513269139194773504
+        },
+        {
+          "display_name": "Loony",
+          "user_id": 974999269004148746
+        },
+        {
+          "display_name": "Chief",
+          "user_id": 1536476123154612297
+        },
+        {
+          "display_name": "tomik2265",
+          "user_id": 984768446954876969
+        },
+        {
+          "display_name": "Domexiryaa",
+          "user_id": 1537769610521088041
+        },
+        {
+          "display_name": "Салют",
+          "user_id": 1083011210900930560
+        },
+        {
+          "display_name": "Василий",
+          "user_id": 1267060866554003577
+        },
+        {
+          "display_name": "Asuna",
+          "user_id": 1247639212073812063
+        },
+        {
+          "display_name": "Teto",
+          "user_id": 1319223555833204750
+        },
+        {
+          "display_name": "Leroiy",
+          "user_id": 851553883411054642
+        }
+      ]
+    },
+    {
+      "id": "alay_active",
+      "title": "ALAY Актив года",
+      "emoji": "💡",
+      "description": "Выберите участника, достойного титула ALAY Актив года.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "background": "assets/nominations/active.png",
+      "participants": [
+        {
+          "display_name": "Viking",
+          "user_id": 632893088146260005
+        },
+        {
+          "display_name": "Abdul",
+          "user_id": 1217457275225112626
+        },
+        {
+          "display_name": "Asuna",
+          "user_id": 1247639212073812063
+        },
+        {
+          "display_name": "Фиалка",
+          "user_id": 1050000768612175952
+        },
+        {
+          "display_name": "Serious Stev",
+          "user_id": 507502716155854848
+        },
+        {
+          "display_name": "Салют",
+          "user_id": 1083011210900930560
+        },
+        {
+          "display_name": "Teto",
+          "user_id": 1319223555833204750
+        },
+        {
+          "display_name": "Loony",
+          "user_id": 974999269004148746
+        },
+        {
+          "display_name": "Sevenly",
+          "user_id": 701046069647245343
+        }
+      ]
+    },
+    {
+      "id": "alay_staff",
+      "title": "ALAY Стафф года",
+      "emoji": "⚖️",
+      "description": "Выберите участника, достойного титула ALAY Стафф года.",
+      "color": "#A92535",
+      "allow_custom": false,
+      "background": "assets/nominations/staff.png",
+      "participants": [
+        {
+          "display_name": "Serious Stev",
+          "user_id": 507502716155854848
+        },
+        {
+          "display_name": "Teto",
+          "user_id": 1319223555833204750
+        },
+        {
+          "display_name": "kir0xsy",
+          "user_id": 1459990621426028614
+        },
+        {
+          "display_name": "Asuna",
+          "user_id": 1247639212073812063
+        },
+        {
+          "display_name": "Ysx0rik",
+          "user_id": 1416494046301392940
+        },
+        {
+          "display_name": "Glitchy",
+          "user_id": 1564932124874776628
+        },
+        {
+          "display_name": "Dimon1449",
+          "user_id": 981370062663483433
+        },
+        {
+          "display_name": "H3vik",
+          "user_id": 533690155932844032
+        },
+        {
+          "display_name": "Linka",
+          "user_id": 1015986488212717629
+        },
+        {
+          "display_name": "Abdul",
+          "user_id": 1217457275225112626
+        }
+      ]
+    },
+    {
+      "id": "alay_voice",
+      "title": "ALAY Голос года",
+      "emoji": "🎙️",
+      "description": "Выберите участника, чей голос достоин звания ALAY Голос года.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "background": "assets/nominations/voice.png",
+      "participants": [
+        {
+          "display_name": "Dimon1449",
+          "user_id": 981370062663483433
+        },
+        {
+          "display_name": "Apelsinov",
+          "user_id": 740904136895102999
+        },
+        {
+          "display_name": "Asuna",
+          "user_id": 1247639212073812063
+        },
+        {
+          "display_name": "Abdul",
+          "user_id": 1217457275225112626
+        },
+        {
+          "display_name": "Данилофф2008",
+          "user_id": 1410260842708074507
+        },
+        {
+          "display_name": "Trace",
+          "user_id": 1191690990298341521
+        },
+        {
+          "display_name": "H3vik",
+          "user_id": 533690155932844032
+        },
+        {
+          "display_name": "Citov",
+          "user_id": 1270988863661146112
+        },
+        {
+          "display_name": "Максим",
+          "user_id": 937081127649308783
+        },
+        {
+          "display_name": "Linka",
+          "user_id": 1015986488212717629
+        }
+      ]
+    },
+    {
+      "id": "alay_rookie",
+      "title": "ALAY Новичок года",
+      "emoji": "🌱",
+      "description": "Выберите участника, достойного звания ALAY Новичок года.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "background": "assets/nominations/rookie.png",
+      "participants": [
+        {
+          "display_name": "Данил",
+          "user_id": 1410260842708074507
+        },
+        {
+          "display_name": "Apelsinov",
+          "user_id": 740904136895102999
+        },
+        {
+          "display_name": "Sevenly",
+          "user_id": 701046069647245343
+        },
+        {
+          "display_name": "Teto",
+          "user_id": 1319223555833204750
+        },
+        {
+          "display_name": "Serious Stev",
+          "user_id": 507502716155854848
+        },
+        {
+          "display_name": "Nash",
+          "user_id": 738826385459511317
+        },
+        {
+          "display_name": "Kisma",
+          "user_id": 765155600433807391
+        },
+        {
+          "display_name": "Chief",
+          "user_id": 1536476123154612297
+        },
+        {
+          "display_name": "Фиалка",
+          "user_id": 1050000768612175952
+        },
+        {
+          "display_name": "Trace",
+          "user_id": 1191690990298341521
+        }
+      ]
+    },
+    {
+      "id": "alay_meme",
+      "title": "ALAY Мем года",
+      "emoji": "😂",
+      "description": "Выберите участника, чей мем стал мемом года по версии Алатеи.",
+      "color": "#A92535",
+      "allow_custom": true,
+      "background": "assets/nominations/meme.png",
+      "participants": [
+        {
+          "display_name": "Slezion",
+          "user_id": 884084296338522162
+        },
+        {
+          "display_name": "Данилофф2008",
+          "user_id": 1410260842708074507
+        },
+        {
+          "display_name": "Abdul",
+          "user_id": 1217457275225112626
+        },
+        {
+          "display_name": "Dimon1449",
+          "user_id": 981370062663483433
+        },
+        {
+          "display_name": "Wulfxen",
+          "user_id": 825340887596007464
+        },
+        {
+          "display_name": "Vedro",
+          "user_id": 1093596791716450354
+        },
+        {
+          "display_name": "Citov",
+          "user_id": 1270988863661146112
+        },
+        {
+          "display_name": "Василий",
+          "user_id": 1267060866554003577
+        }
+      ]
+    }
+  ]
+}
